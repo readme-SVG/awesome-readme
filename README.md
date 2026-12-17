@@ -44,6 +44,7 @@ Create a README visually, assemble profile sections, or generate a first draft.
 | Resource | What it does |
 | --- | --- |
 | [readme.so](https://readme.so/) | Browser-based Markdown editor with a section library and live preview. |
+| [README GEO editor](https://yuzhang-zhong.github.io/README-GEO-editor/) · [source](https://github.com/yuzhang-zhong/README-GEO-editor) | Compare a GitHub README rewrite with its original and edit selected sentences with Claude Code, Codex or GitHub Copilot. |
 | [GitHub Profile README Generator](https://rahuldkjain.github.io/gh-profile-readme-generator/) · [source](https://github.com/rahuldkjain/github-profile-readme-generator) | Build a profile README with social links, skills, and common widgets. |
 | [Profile Readme Generator](https://profile-readme-generator.com/) · [source](https://github.com/maurodesouza/profile-readme-generator) | Generate a personalized profile README from a visual interface. |
 | [GitHub Profilinator](https://github.com/rishavanand/github-profilinator) | GUI components for composing a GitHub profile README. |
