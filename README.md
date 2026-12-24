@@ -52,6 +52,7 @@ Create a README visually, assemble profile sections, or generate a first draft.
 | [GitHub Profile Readme Maker](https://github.com/VishwaGauravIn/github-profile-readme-maker) | Profile README builder with configurable sections and add-ons. |
 | [GitHub Profile Header Generator](https://leviarista.github.io/github-profile-header-generator/) · [source](https://github.com/leviarista/github-profile-header-generator) | Create a custom header graphic for your profile README. |
 | [GitHub Profile README Generator](https://github.com/readme-SVG/github-profile-readme-generator) | Generate a customizable, terminal-style profile README. |
+| [GitHub Markdown Builder](https://monapdx.github.io/Github-Tools/github_dashboard_builder.html) | Markdown generator for repo README.md files and profiles, with templates and live preview. |
 
 ## Profile inspiration and templates
 
