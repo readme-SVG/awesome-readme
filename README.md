@@ -118,6 +118,7 @@ Use animation sparingly, provide meaningful alternative text, and make sure impo
 | [GitHub Profile 3D Contrib](https://github.com/yoshi389111/github-profile-3d-contrib) | Generate a 3D-style contribution graph as SVG. |
 | [GitHub Readme Contribution Graph Generator](https://github.com/Man0dya/Readme-Contribution-Graph-Generator) | Generate contribution graph visuals with animated SVG options. |
 | [Readme Contribution Snake](https://github.com/Platane/snk) | Generate a snake animation from GitHub contribution activity. |
+| [Git by Rail](https://kkm6744.github.io/git-by-rail/) | Turn 52 weeks of Git activity into an animated SVG train with one window per day. [Source](https://github.com/kkm6744/git-by-rail) |
 | [readme-SVG Donut](https://github.com/readme-SVG/readme-SVG-Donut) | Decorative donut-style README visualization project. |
 | [Readme PR SVG Generator](https://github.com/readme-SVG/readme-pr-svg-generator) | Generate SVG assets related to pull requests. |
 
